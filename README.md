@@ -1,5 +1,20 @@
 **English** · [简体中文](https://github.com/hybtc8888/hybtc8888/blob/main/README.zh-CN.md)
 
+I’m **He wen**. I build computer vision models, game maps, and tools that travel between Windows and Mac.
+
+<a href="https://github.com/hybtc8888/OpenDiceVision/blob/main/README.en.md">
+  <picture>
+    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/hybtc8888/hybtc8888/main/assets/open-dice-en-mobile.jpg">
+    <img src="./assets/open-dice-en.jpg" width="100%" alt="OpenDiceVision synthetic example. The five top faces read 2, 5, 3, 2, 6 from left to right.">
+  </picture>
+</a>
+
+**OpenDiceVision** reads the top faces of five dice from a phone camera. The T8V model weights take up just **0.69 MB**. In video, it checks consecutive frames before reporting a roll and can hold off when the cup obscures the pips.
+
+**[Try the image above →](https://github.com/hybtc8888/OpenDiceVision/blob/main/README.en.md#read-a-photo)** · [Sample gallery](https://github.com/hybtc8888/OpenDiceVision/blob/main/docs/GALLERY.en.md) · [Results and limitations](https://github.com/hybtc8888/OpenDiceVision/blob/main/docs/RESULTS.en.md) · [Contribute footage](https://github.com/hybtc8888/OpenDiceVision/blob/main/CONTRIBUTING.en.md)
+
+## Across devices
+
 <a href="https://github.com/hybtc8888/codex-env-sync">
   <picture>
     <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/hybtc8888/hybtc8888/main/assets/codex-env-sync-en-mobile.webp">
@@ -7,13 +22,11 @@
   </picture>
 </a>
 
-I'm **He wen**. I switch between Windows and Mac, and I build small tools for the chores I keep running into. Sometimes that happens in games, too.
-
-**Codex Env Sync** lets me upload my Codex settings and skills on one computer and pick them up on another. Each device keeps its own login.
+**Codex Env Sync** moves settings and skills between Windows and Mac while keeping each computer signed in to its own account.
 
 **[Download for Windows or Mac →](https://github.com/hybtc8888/codex-env-sync/releases/latest)** · [Read the setup guide](https://github.com/hybtc8888/codex-env-sync#quick-start)
 
----
+## Finding work
 
 <a href="https://github.com/hybtc8888/ChanceScout">
   <picture>
@@ -22,11 +35,11 @@ I'm **He wen**. I switch between Windows and Mac, and I build small tools for th
   </picture>
 </a>
 
-**ChanceScout** turns public requests and discussions into leads for paid work and product ideas. Each brief links to the original source, explains what someone is asking for, and flags the details you still need to check.
+**ChanceScout** finds paid work and product ideas in public discussions. Each brief links to the original request and flags details to verify.
 
 **[Read a fictional sample brief (Chinese) →](https://github.com/hybtc8888/ChanceScout/blob/main/examples/report.example.md)** · [Download the skill](https://github.com/hybtc8888/ChanceScout/releases/latest)
 
----
+## Game maps
 
 <a href="https://github.com/hybtc8888/the-legend-of-zelda-tears-of-the-kingdom-exploration-map">
   <picture>
@@ -35,7 +48,7 @@ I'm **He wen**. I switch between Windows and Mac, and I build small tools for th
   </picture>
 </a>
 
-**Tears of the Kingdom Exploration Map** tracks discoveries on the game's own Sky, Surface, and Depths maps. Completed markers fade, and you can hide them to see what's left. Built for Tears of the Kingdom 1.4.3 running through MacNativeGames on Apple silicon.
+**Tears of the Kingdom Exploration Map** tracks discoveries across the Sky, Surface, and Depths. Completed markers fade or disappear with a toggle. Built for version 1.4.3 on Apple silicon Macs running MacNativeGames.
 
 **[Read the installation guide →](https://github.com/hybtc8888/the-legend-of-zelda-tears-of-the-kingdom-exploration-map#install-on-mac)** · [Release notes](https://github.com/hybtc8888/the-legend-of-zelda-tears-of-the-kingdom-exploration-map/releases)
 
