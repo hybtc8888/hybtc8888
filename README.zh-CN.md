@@ -11,7 +11,7 @@
 
 **OpenDiceVision** 用手机画面读出五颗骰子的顶面点数。T8V 的模型权重只有 **0.69 MB**。视频里，模型会等连续几帧读数一致再报数，遇到遮挡时可以暂缓判断。
 
-**[用上图试一次 →](https://github.com/hybtc8888/OpenDiceVision#先读一张图)**　·　[样图库](https://github.com/hybtc8888/OpenDiceVision/blob/main/docs/GALLERY.md)　·　[实测与局限](https://github.com/hybtc8888/OpenDiceVision/blob/main/docs/RESULTS.md)　·　[贡献视频](https://github.com/hybtc8888/OpenDiceVision/blob/main/CONTRIBUTING.md)
+**[试读样图 →](https://github.com/hybtc8888/OpenDiceVision#先读一张图)** · [样图库](https://github.com/hybtc8888/OpenDiceVision/blob/main/docs/GALLERY.md) · [实测与局限](https://github.com/hybtc8888/OpenDiceVision/blob/main/docs/RESULTS.md) · [贡献视频](https://github.com/hybtc8888/OpenDiceVision/blob/main/CONTRIBUTING.md)
 
 ## 跨设备工作
 
@@ -24,7 +24,7 @@
 
 **Codex Env Sync** 让 Windows 和 Mac 共用一套 Codex 配置和技能。登录状态留在各自的电脑上。
 
-**[下载 Windows / Mac 版 →](https://github.com/hybtc8888/codex-env-sync/releases/latest)**　·　[中文使用说明](https://github.com/hybtc8888/codex-env-sync/blob/main/README.zh-CN.md)
+**[下载 Windows / Mac 版 →](https://github.com/hybtc8888/codex-env-sync/releases/latest)** · [中文使用说明](https://github.com/hybtc8888/codex-env-sync/blob/main/README.zh-CN.md)
 
 ## 寻找机会
 
@@ -37,7 +37,7 @@
 
 **ChanceScout · AI 找路子** 从公开讨论里寻找有偿任务和产品需求。每条线索都附上原始出处，并列出还需核实的条件。
 
-**[看一份虚构教学样报 →](https://github.com/hybtc8888/ChanceScout/blob/main/examples/report.example.md)**　·　[下载技能包](https://github.com/hybtc8888/ChanceScout/releases/latest)
+**[看一份虚构教学样报 →](https://github.com/hybtc8888/ChanceScout/blob/main/examples/report.example.md)** · [下载技能包](https://github.com/hybtc8888/ChanceScout/releases/latest)
 
 ## 游戏探索
 
@@ -50,7 +50,7 @@
 
 **《王国之泪》探索地图**在天空、地面和地底地图上跟踪收集进度。已完成的点位会变暗，也能一键隐藏。适用于通过 MacNativeGames 运行《王国之泪》1.4.3 的 Apple 芯片 Mac。
 
-**[查看中文安装指南 →](https://github.com/hybtc8888/the-legend-of-zelda-tears-of-the-kingdom-exploration-map/blob/main/docs/zh-Hans/README.md)**　·　[查看版本更新](https://github.com/hybtc8888/the-legend-of-zelda-tears-of-the-kingdom-exploration-map/releases)
+**[查看中文安装指南 →](https://github.com/hybtc8888/the-legend-of-zelda-tears-of-the-kingdom-exploration-map/blob/main/docs/zh-Hans/README.md)** · [查看版本更新](https://github.com/hybtc8888/the-legend-of-zelda-tears-of-the-kingdom-exploration-map/releases)
 
 ## 日常小工具
 
