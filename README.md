@@ -2,6 +2,21 @@
 
 I’m **He wen**. I build computer vision models, game maps, and tools that travel between Windows and Mac.
 
+<a href="https://github.com/hybtc8888/OpenPokerVision/blob/main/README.en.md">
+  <picture>
+    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/hybtc8888/hybtc8888/main/assets/open-poker-en-mobile.jpg">
+    <img src="./assets/open-poker-en.jpg" width="100%" alt="OpenPokerVision example. Three visible corner indices belong to two overlapping queens of hearts.">
+  </picture>
+</a>
+
+**OpenPokerVision** reads overlapping playing cards offline on a CPU. In this sample, it matches three visible corners to two queens of hearts. It also handles 27-card Guandan hands and flags uncertain readings for review.
+
+**[Try the sample →](https://github.com/hybtc8888/OpenPokerVision/blob/main/README.en.md#quick-start)** · [27-card example](https://github.com/hybtc8888/OpenPokerVision/blob/main/examples/hand.jpg) · [Evaluation](https://github.com/hybtc8888/OpenPokerVision/blob/main/docs/RESULTS.md) · [Licensing](https://github.com/hybtc8888/OpenPokerVision/blob/main/LICENSE)
+
+Free for noncommercial use. [Request commercial permission](https://github.com/hybtc8888/OpenPokerVision/issues/new?template=commercial.yml).
+
+---
+
 <a href="https://github.com/hybtc8888/OpenDiceVision/blob/main/README.en.md">
   <picture>
     <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/hybtc8888/hybtc8888/main/assets/open-dice-en-mobile.jpg">

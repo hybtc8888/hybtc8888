@@ -2,6 +2,21 @@
 
 我是 **He wen**。我做计算机视觉模型，也做游戏地图和能在 Windows、Mac 之间接力的小工具。
 
+<a href="https://github.com/hybtc8888/OpenPokerVision">
+  <picture>
+    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/hybtc8888/hybtc8888/main/assets/open-poker-zh-mobile.jpg">
+    <img src="./assets/open-poker-zh.jpg" width="100%" alt="OpenPokerVision 合成样图。两张红桃 Q 错叠，露出三个角标，绿色方框标出各自的位置。">
+  </picture>
+</a>
+
+**OpenPokerVision** 能在普通 CPU 上离线识别扑克牌。图中露出了三个角标，模型根据方向和遮挡关系，认出这是两张红桃 Q。它也能识别掼蛋的 27 张手牌，遇到点数或数量冲突时会标记待核。
+
+**[试读样图 →](https://github.com/hybtc8888/OpenPokerVision#跑一张图)** · [27 张手牌](https://github.com/hybtc8888/OpenPokerVision/blob/main/examples/hand.jpg) · [评测与局限](https://github.com/hybtc8888/OpenPokerVision/blob/main/docs/RESULTS.md) · [许可条款](https://github.com/hybtc8888/OpenPokerVision/blob/main/LICENSE)
+
+非商用免费，商用请先[联系作者取得授权](https://github.com/hybtc8888/OpenPokerVision/issues/new?template=commercial.yml)。
+
+---
+
 <a href="https://github.com/hybtc8888/OpenDiceVision">
   <picture>
     <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/hybtc8888/hybtc8888/main/assets/open-dice-zh-mobile.jpg">
